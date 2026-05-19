@@ -1,0 +1,22 @@
+{
+    "schemaVersion": 1,
+    "id": "xaerowaypointcommand",
+    "version": "${version}",
+    "name": "Xaero Waypoint Command",
+    "description": "Add waypoint command",
+    "authors": [],
+    "contact": {},
+    "license": "MIT",
+    "icon": "assets/xaerowaypointcommand/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "me.imbanana.xaerowaypointcommand.XaeroWaypointCommandClient"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=${loader_version}",
+        "fabric-api": "*",
+        "minecraft": "${minecraft_version}"
+    }
+}
